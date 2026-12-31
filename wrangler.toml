@@ -1,0 +1,7 @@
+name = "navena-contact"
+main = "worker/contact.js"
+compatibility_date = "2026-12-30"
+
+[vars]
+TO_EMAIL = "ramin.afhami.af@gmail.com"
+ALLOWED_ORIGIN = "*"
