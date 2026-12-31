@@ -36,6 +36,7 @@ jobs:
         run: npm run build
         env:
           GITHUB_PAGES: 'true'
+          NEXT_PUBLIC_BASE_PATH: /navena
           NEXT_PUBLIC_CONTACT_ENDPOINT: ${{ vars.CONTACT_WORKER_URL }}
 
       - name: Upload Pages artifact
